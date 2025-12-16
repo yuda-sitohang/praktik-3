@@ -1,0 +1,66 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+}
+
+.App {
+  min-height: 100vh;
+}
+
+/* Mengatur lebar maksimum untuk tampilan laptop */
+.App-main {
+  max-width: 1200px; 
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.section-header h2 {
+  color: #333;
+  font-size: 24px;
+  margin: 0;
+}
+
+/* User Management Styles: Grid untuk 3 kartu pengguna */
+.users-grid {
+  display: grid;
+  /* Memastikan kartu terlihat lega dan tidak menumpuk */
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); 
+  gap: 20px;
+}
+
+/* Media Query (Tampilan HP/Tablet) */
+@media (max-width: 768px) {
+  .App-main {
+    padding: 0 15px;
+  }
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .section-header h2 {
+    font-size: 20px;
+  }
+  .users-grid {
+    grid-template-columns: 1fr;
+  }
+}
